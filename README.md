@@ -29,4 +29,4 @@
 Ready to improve your poker game? Get the latest version of the solver, check out the changelogs, and download the installation files directly from our releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                       
+                                        
